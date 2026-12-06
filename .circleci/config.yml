@@ -4,15 +4,14 @@ jobs:
 
   build_and_test:
     docker:
-      - image: cimg/node:14.19
+      - image: cimg/node:22.12
     working_directory: ~/FirefoxColor
     steps:
       - checkout
       - restore_cache:
           keys:
-          - v1-dependencies-{{ checksum "package.json" }}
-          - v1-dependencies-
-      - run: sudo npm install -g npm@latest
+          - v2-dependencies-{{ checksum "package.json" }}
+          - v2-dependencies-
       - run: npm ci
       - run: bash ./gen-environment.sh >> $BASH_ENV
       - run: npm run lint
@@ -23,7 +22,7 @@ jobs:
       - save_cache:
           paths:
             - node_modules
-          key: v1-dependencies-{{ checksum "package.json" }}
+          key: v2-dependencies-{{ checksum "package.json" }}
       - persist_to_workspace:
           root: .
           paths:
@@ -31,7 +30,7 @@ jobs:
 
   deploy_development:
     docker:
-      - image: cimg/node:14.19
+      - image: cimg/node:22.12
     working_directory: ~/FirefoxColor
     steps:
       - attach_workspace:

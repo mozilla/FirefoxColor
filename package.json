@@ -59,7 +59,7 @@
     "deploy": "gh-pages -x -d build/web -r \"https://$GH_TOKEN@github.com/mozilla/FirefoxColor.git\""
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=22.0.0"
   },
   "license": "MPL-2.0",
   "repository": "mozilla/FirefoxColor",
@@ -99,7 +99,6 @@
     "mini-css-extract-plugin": "0.5.0",
     "mocha": "8.1.1",
     "mock-require": "3.0.3",
-    "node-sass": "4.14.1",
     "nodemon": "2.0.4",
     "npm-run-all": "4.1.4",
     "onchange": "7.0.2",
@@ -108,6 +107,7 @@
     "react-svg": "7.2.14",
     "require-context": "1.1.0",
     "rimraf": "2.6.3",
+    "sass": "1.32.13",
     "sass-loader": "7.1.0",
     "sinon": "7.3.1",
     "stylelint": "13.6.1",

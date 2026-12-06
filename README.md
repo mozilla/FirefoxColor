@@ -4,7 +4,7 @@
 
 ## Get Started
 
-1. Install Node 14+ (e.g., using [node version manger][nvm])
+1. Install Node 22+ (see `.nvmrc`) (e.g., using [node version manger][nvm])
 
 1. Clone the repo, install dependencies, start the dev environment:
    ```
